@@ -4,7 +4,7 @@ Sourced answers about people and companies from one API: 99 operations, one key.
 
 ## Your first successful call in 60 seconds
 
-1. Get a free key (100 free credits, no card): https://foxapis.com/trial
+1. Get a free key (100 free credits, no card): https://foxapis.com/trial?ref=gh-examples
 2. `export FOXAPIS_KEY=fxp_live_...` (your own key; never commit it)
 3. Run the cheapest example (2 credits):
 
@@ -27,8 +27,8 @@ You get back a score, a tier, the reasons and a suggested angle, for example `{"
 
 ## Good to know
 
-- Auth is a Bearer key. Credits per call are in the API description of each method; prices are only on https://foxapis.com/pricing .
+- Auth is a Bearer key. Credits per call are in the API description of each method; prices are only on https://foxapis.com/pricing?ref=gh-examples .
 - Async methods answer 202 with a job id; poll `GET /v1/jobs/{job_id}` until `status` is `done`. The examples do this for you.
-- Full reference: https://foxapis.com/docs/ . Machine-readable: https://foxapis.com/openapi.json . MCP server for AI clients: https://foxapis.com/mcp . A tiny SDK generated from the spec lives in ../foxapis-sdk.
+- Full reference: https://foxapis.com/docs/?ref=gh-examples . Machine-readable: https://foxapis.com/openapi.json . MCP server for AI clients: https://foxapis.com/mcp . A tiny SDK generated from the spec lives in ../foxapis-sdk.
 
 Generated 2026-11-18 from the public spec (v1.5.0).
