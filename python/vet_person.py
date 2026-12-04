@@ -14,7 +14,7 @@ BODY = json.loads(json.dumps(BODY))
 
 def call(method, path, body=None):
     req = urllib.request.Request("https://api.foxapis.com" + path, method=method, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
+                                 headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json", "User-Agent": "foxapis-examples"})
     with urllib.request.urlopen(req, timeout=120) as r:
         return r.status, json.loads(r.read().decode())
 

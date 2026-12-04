@@ -1,0 +1,29 @@
+---
+description: When to use the FoxAPIs public record tools, and how to report what they return
+alwaysApply: false
+---
+
+# FoxAPIs public records
+
+## Use it for
+
+- SEC Form D notices of private raises.
+- US state layoff (WARN) notices.
+- Checks on a vendor, a nonprofit or a US federal contractor.
+- Executive changes that listed companies report on SEC Form 8-K: only if a FoxAPIs executive-change tool is available. The two servers in this plugin do not list one today. Say so and do not answer from memory.
+
+## Which server
+
+- `foxapis-free` needs no key: company ID (CIK) search, Form D filer search, layoff notice search, and a check of when a developer tool last shipped. Names, dates and links only.
+- `foxapis` needs the user's own FoxAPIs key and spends their credits. Say so before the first paid call. Prices: https://foxapis.com/pricing
+
+## How to answer
+
+- Give the record's date and source link with every fact.
+- If nothing matched, say that no record we hold matches. That is not proof that nothing exists.
+- Similar names can be different companies. If several match, list them and ask which one is meant.
+- A tool that failed did not check anything. Say it was not checked.
+
+## Do not use it for
+
+- Decisions about a person's credit, job or housing, or insurance.

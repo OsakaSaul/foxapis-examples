@@ -1,5 +1,5 @@
-// Score the buyer intent of a post. Works with the trial key and answers in about a second. Checked 2026-11-18: score 65, tier high, 2 credits.
-// Score the buyer intent of a social post. 2 credits.
+// Score the buyer intent of a post. Checked 2026-12-04: answers 200 with a score, a tier and the reasons.
+// Score the buyer intent of a social post.
 // Run: FOXAPIS_KEY=... node score_intent.mjs   (Node 18 or newer; no packages needed)
 const KEY = process.env.FOXAPIS_KEY;
 const BODY = {

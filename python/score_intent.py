@@ -1,5 +1,5 @@
-"""Score the buyer intent of a post. Works with the trial key and answers in about a second. Checked 2026-11-18: score 65, tier high, 2 credits.
-Score the buyer intent of a social post. 2 credits.
+"""Score the buyer intent of a post. Checked 2026-12-04: answers 200 with a score, a tier and the reasons.
+Score the buyer intent of a social post.
 Run: FOXAPIS_KEY=... python score_intent.py   (no packages needed; standard library only)
 """
 import json, os, time, urllib.request
@@ -14,7 +14,7 @@ BODY = json.loads(json.dumps(BODY))
 
 def call(method, path, body=None):
     req = urllib.request.Request("https://api.foxapis.com" + path, method=method, data=json.dumps(body).encode() if body is not None else None,
-                                 headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
+                                 headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json", "User-Agent": "foxapis-examples"})
     with urllib.request.urlopen(req, timeout=120) as r:
         return r.status, json.loads(r.read().decode())
 

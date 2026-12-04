@@ -1,0 +1,36 @@
+{
+  "name": "foxapis",
+  "displayName": "FoxAPIs",
+  "version": "0.1.0",
+  "description": "Public records about companies, with dates and source links: SEC Form D raises, US state layoff notices, and checks on a vendor, a nonprofit or a federal contractor. Four lookups need no key.",
+  "author": {
+    "name": "FoxAPIs",
+    "email": "hello@foxapis.com",
+    "url": "https://foxapis.com/?ref=cursor"
+  },
+  "homepage": "https://foxapis.com/?ref=cursor",
+  "repository": "https://github.com/OsakaSaul/foxapis-examples",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "sec",
+    "form-d",
+    "warn",
+    "layoff-notices",
+    "public-records",
+    "vendor-risk",
+    "nonprofit",
+    "federal-contractor"
+  ],
+  "logo": "assets/logo.svg",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "FOXAPIS_API_KEY": {
+        "type": "string",
+        "title": "FoxAPIs API key",
+        "description": "Only for the \"foxapis\" server. The \"foxapis-free\" server needs no key. A key: https://foxapis.com/trial/?ref=cursor"
+      }
+    }
+  }
+}
