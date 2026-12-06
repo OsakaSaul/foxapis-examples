@@ -59,3 +59,7 @@ Neither is for decisions about a person's credit, job or housing.
 - Full reference: https://foxapis.com/docs/?ref=cursor . Machine-readable: https://foxapis.com/openapi.json
 
 MIT licence.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
