@@ -36,4 +36,4 @@ Vendor risk, nonprofit and federal contractor checks use POST /v1/vendor_risk, /
 
 1. Give the finding in one or two sentences, then list each record with its date and source link.
 2. State the limits: layoff notices cover some states, each as current as the state has published.
-3. Do not present results as the sole basis for a hiring, credit or tenancy decision.
+3. Do not present results as the sole basis for a credit or tenancy decision.
